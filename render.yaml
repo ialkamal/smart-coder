@@ -1,0 +1,11 @@
+# Minimal Render service configuration
+services:
+  - type: web
+    name: smart-code-reviewer
+    env: docker
+    plan: free
+    dockerfilePath: Dockerfile
+    envVars:
+      - key: OPENAI_API_KEY
+      - key: GITHUB_APP_ID
+      - key: GITHUB_PRIVATE_KEY
